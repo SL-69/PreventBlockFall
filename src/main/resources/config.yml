@@ -1,22 +1,36 @@
-# Count - Maximum number of falling entities per chunk.
-# DelayForFall - Time (ticks) before next blocks fall (after previous blocks drop items)
-# AutoFall - If true, then automatically makes blocks fall that are not in the range (count*)
-# when previous blocks disappear. If false, then the \"CB_highlight\" function will not work
-# because it is useless in this case.
-# Glow - Falling blocks will be highlighted
-# CB_highlight - temporarily flying blocks will be replaced on glass for understand what is happening
+# - Lite: A simplified version of the plugin. If a block falls into a cobweb = drops.
+# Suitable for versions below 1.13
+# - Count: max number of falling entities per chunk
+# - NextFallTime: time (ticks) before next blocks fall (after previous blocks drop items)
+# - AutoFall: If true, then automatically makes blocks fall that are not in the range (count*)
+# when previous blocks disappear. If false, then the \"BlocksHighlight\" function will not work
+# because it is useless in this case
+# - BlocksHighlight: if true all waiting blocks to fall transform to another blocks for indicate
+# actions will be. Recommended for low versions because fall blocks is invisible in air
+# - NextBlock: next falling block transform into another
+# - BlockWaiting: waiting block transform into another
+# - OrigOnDisable: waiting blocks become this while the plugin is disabled." +
+# Allowed values: "original" or "BEDROCK" +
+# - Glow: falling blocks will be glowing
+# - GlowColor: glowing color outline of a falling block (for example WHITE, RED, or BLUE)
+# - CheckUpdates: check automatically plugin updates?
 # Don't delete version! If u delete this - future updates edit config incorrectly
 
 settings:
+ Lite: true
  Count: 25
- DelayForFall: 60
+ NextFallTime: 5
  AutoFall: true
- CB_highlight: false
+ BlocksHighlight: false
+ NextBlock: GOLD_BLOCK
+ BlockWaiting: IRON_BLOCK
+ OrigOnDisable: original
  Glow: false
+ GlowColor: WHITE
  CheckUpdates: true
 lang:
- prefix: '&8[&f&lPBF&8] ->'
- config_reloaded: '&aConfig successfully reloaded!'
- no_permission: '&cNo permission!'
+ Prefix: '&8&l-=[&f&lPreventBlockFall&8&l]=-'
+ ConfigReloaded: '&aConfig successfully reloaded!'
+ NoPerm: '&cNo permission!'
 debug: false
 version: "1.3"

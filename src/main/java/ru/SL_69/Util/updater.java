@@ -1,4 +1,4 @@
-package ru.tioplaya.util;
+package ru.SL_69.Util;
 
 import org.bukkit.Bukkit ;
 import org.bukkit.plugin.java.JavaPlugin ;
@@ -24,7 +24,10 @@ public class updater {
         Bukkit.getScheduler().runTaskAsynchronously(this.plugin, () -> {
             try (InputStream is = new URL("https://api.spigotmc.org/legacy/update.php?resource=" + this.resourceId + "/~").openStream(); Scanner scann = new Scanner(is)) {
                 if (scann.hasNext()) {
-                    consumer.accept(scann.next());
+                    String version = scann.next();
+                    if (plugin.isEnabled()) {
+                        Bukkit.getScheduler().runTask(plugin, () -> consumer.accept(version));
+                    }
                 }
             } catch (IOException e) {
                 plugin.getLogger().warning("Unable to check for updates: " + e.getMessage());

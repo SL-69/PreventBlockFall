@@ -1,15 +1,15 @@
-package ru.tioplaya.commands;
+package ru.SL_69.Commands;
 
 import org.bukkit.command.Command;
 import org.bukkit.command.CommandSender;
 import org.bukkit.command.TabCompleter;
-import ru.tioplaya.PreventBlockFall;
+import ru.SL_69.PreventBlockFall;
 
 import javax.annotation.Nonnull;
 import java.util.List;
 
 public class MainTC implements TabCompleter {
-    PreventBlockFall plugin;
+    private final PreventBlockFall plugin;
     public MainTC (PreventBlockFall plugin) {
         this.plugin = plugin;
     }
@@ -24,12 +24,8 @@ public class MainTC implements TabCompleter {
         }
         if (args.length == 2 && args[0].equalsIgnoreCase("debug") && plugin.debug) {
             return List.of(
-                    "all",
-                    "enta",
-                    "cba",
-                    "mapsa",
-                    "ent",
-                    "maps"
+                    "stats",
+                    "cstats"
             );
         }
         return null;

@@ -1,10 +1,15 @@
 <component name="InspectionProjectProfileManager">
   <profile version="1.0">
     <option name="myName" value="Project Default" />
+    <inspection_tool class="SqlNoDataSourceInspection" enabled="false" level="WARNING" enabled_by_default="false" />
     <inspection_tool class="VulnerableLibrariesLocal" enabled="true" level="WARNING" enabled_by_default="true">
       <option name="isIgnoringEnabled" value="true" />
       <option name="ignoredModules">
         <list>
+          <option value="PreventBlockFall" />
+          <option value="PreventBlockFall" />
+          <option value="PreventBlockFall" />
+          <option value="PreventBlockFall" />
           <option value="PreventBlockFall" />
           <option value="PreventBlockFall" />
           <option value="PreventBlockFall" />
@@ -19,6 +24,10 @@
           <option value="junit:junit:4.10" />
           <option value="org.yaml:snakeyaml:1.23" />
           <option value="commons-io:commons-io:2.4" />
+          <option value="commons-codec:commons-codec:1.10" />
+          <option value="org.apache.commons:commons-lang3:3.5" />
+          <option value="org.apache.logging.log4j:log4j-core:2.8.1" />
+          <option value="org.yaml:snakeyaml:1.19" />
         </list>
       </option>
       <option name="ignoredReasons">
@@ -28,6 +37,10 @@
           <option value="Not exploitable" />
           <option value="Not exploitable" />
           <option value="Not exploitable" />
+          <option value="Не эксплуатируема" />
+          <option value="Не эксплуатируема" />
+          <option value="Не эксплуатируема" />
+          <option value="Не эксплуатируема" />
         </list>
       </option>
     </inspection_tool>

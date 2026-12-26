@@ -1,12 +1,12 @@
 name: PreventBlockFall
-author: Tioplaya
+author: SL-69
 version: '${project.version}'
-main: ru.tioplaya.PreventBlockFall
+main: ru.SL_69.PreventBlockFall
 load: STARTUP
-website: https://github.com/Tioplaya/PreventBlockFall
-api-version: 1.13
+website: https://github.com/SL-69/PreventBlockFall
+api-version: '1.13'
 commands:
   PreventBlockFall:
     aliases: [ pbf, pbfall ]
-    usage: "Usage: /pbf [reload/debug] <all/enta/cba/mapsa/ent/maps>"
+    usage: "Usage: /pbf [reload/debug] <stats/cstats>"
     description: main command
