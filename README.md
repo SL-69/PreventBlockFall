@@ -33,7 +33,5 @@ pbf.admin - reload plugin
 <a href="https://bstats.org/plugin/bukkit/PreventBlockFall">
   <img src="https://bstats.org/signatures/bukkit/PreventBlockFall.svg"
        alt="bStats" width="700" height="250" align="left">
-</a>
-
-
+</a> <br><br><br><br><br><br><br><br><br><br><br><br><br>
 Translated in english with google translator
